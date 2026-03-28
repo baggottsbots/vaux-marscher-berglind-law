@@ -1,0 +1,1 @@
+tailwind.config = { theme: { extend: { colors: { brand: '#8B0000', coal: '#222222' } } } }
